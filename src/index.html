@@ -4,236 +4,192 @@
     <meta charset="UTF-8" />
     <meta name="google-adsense-account" content="ca-pub-1328216753005293" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yossi Hertzberg</title>
+    <meta name="theme-color" content="#0d100f" />
+    <title>Yossi Hertzberg — Software Engineer</title>
     <meta
       name="description"
-      content="Yossi Hertzberg is a senior software engineer building AI-driven and cloud-based products across backend systems, fullstack development, and infrastructure."
+      content="Yossi Hertzberg is a software engineer specializing in production AI agents and distributed systems. He designed and built the framework behind Kai at Kapwing."
     />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="./fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./surf.js"></script>
   </head>
   <body>
-    <canvas class="math-bg" id="math-bg" aria-hidden="true"></canvas>
-    <div class="bg-orb bg-orb-left"></div>
+    <header class="masthead shell" id="top">
+      <a class="monogram" href="#top" aria-label="Yossi Hertzberg home">
+        <img src="./mark.svg" width="38" height="28" alt="" />
+      </a>
+      <nav aria-label="Main">
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a class="linkedin" href="https://www.linkedin.com/in/yossi-hertzberg" target="_blank" rel="noreferrer">LinkedIn<span class="arrow" aria-hidden="true"></span></a>
+      </nav>
+    </header>
+
     <main class="shell">
-      <header class="hero" id="top">
+      <section class="hero" aria-labelledby="name">
         <div class="hero-copy">
-          <p class="eyebrow">Senior Software Engineer</p>
-          <h1>Yossi Hertzberg</h1>
+          <p class="eyebrow">Software Engineer</p>
+          <h1 id="name">Yossi Hertzberg</h1>
           <p class="intro">
-            I build AI-driven and cloud-based products across backend systems, fullstack experiences, and
-            infrastructure.
+            I specialize in AI agents and distributed systems. At Kapwing, I designed and built the framework behind
+            <a href="https://www.kapwing.com/kai" target="_blank" rel="noreferrer">Kai</a>,
+            an AI agent that creates and edits images and videos from a prompt.
           </p>
-          <div class="meta-line">
-            <span>San Francisco, CA</span>
-          </div>
-          <div class="contact-line">
-            <a href="https://linkedin.com/in/yossi-hertzberg" target="_blank" rel="noreferrer">LinkedIn</a>
-            <span class="divider">/</span>
-            <a href="#experience">Experience</a>
-          </div>
+          <p class="location">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+              <circle cx="12" cy="10" r="2.75" />
+            </svg>
+            San Francisco, CA
+          </p>
         </div>
-      </header>
-
-      <section id="about" class="panel">
-        <h2><span class="section-icon" aria-hidden="true">◔</span> About</h2>
-        <p>
-          I like building products that sit between strong engineering and strong product taste. Recent work has
-          included multimodal AI creation tools, multilingual dubbing systems, cloud security products, and
-          AI-driven analytics.
-        </p>
-        <p>
-          I work best on product-minded engineering teams where the job is not just to build the system, but to
-          shape the experience, make smart technical tradeoffs, and ship something people actually use.
-        </p>
+        <canvas id="surf" width="520" height="380" aria-hidden="true"></canvas>
       </section>
 
-      <section id="impact" class="panel">
-        <h2><span class="section-icon" aria-hidden="true">⊹</span> Selected Impact</h2>
-        <ul>
-          <li>Core engineer on Kai, an AI agent for generating and editing visual media at Kapwing.</li>
-          <li>Implemented multimodal input and masking workflows to guide image and video generation.</li>
-          <li>Built agent tools and orchestration systems for multimodal generative model pipelines.</li>
-          <li>Improved AI dubbing quality, speech timing, and multilingual alignment for video localization.</li>
-          <li>Helped launch Cradlepoint's first AI-driven customer insights and analytics capabilities.</li>
-        </ul>
-      </section>
+      <section id="experience">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <article class="job">
+            <p class="dates">Mar 2025 – Present</p>
+            <div class="details">
+              <h3>Kapwing</h3>
+              <p class="role">Senior Full-Stack Software Engineer</p>
+              <p>
+                I built the system that lets Kai break a request into steps, choose editing tools,
+                and recover when a step fails. I also built tools to trace each step in production
+                and test whether changes to Kai’s prompts improved task completion and output quality.
+              </p>
+              <p>
+                For <a href="https://www.kapwing.com/ai/dubbing" target="_blank" rel="noreferrer">AI Dubbing</a>,
+                I improved speech quality and kept translated dialogue in sync with the video.
+              </p>
+            </div>
+          </article>
 
-      <section id="experience" class="panel">
-        <h2><span class="section-icon" aria-hidden="true">⌘</span> Experience</h2>
+          <article class="job">
+            <p class="dates">Jun 2021 – Nov 2024</p>
+            <div class="details">
+              <h3>Cradlepoint <span class="affiliation">/ Ericsson</span></h3>
+              <p class="role">Senior Software Engineer</p>
+              <p>
+                I built services and APIs for
+                <a href="https://cradlepoint.ericsson.com/products/netcloud/secure-connect/" target="_blank" rel="noreferrer">Secure Connect</a>,
+                which connects remote devices to private networks. I also built the backend for Cradlepoint’s
+                first <a href="https://cradlepoint.ericsson.com/products/netcloud/aiops-for-cellular-networks/" target="_blank" rel="noreferrer">AI-powered network analytics</a>
+                to help customers spot problems across their devices.
+              </p>
+            </div>
+          </article>
 
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Senior Fullstack Software Engineer</h3>
-            <p>Kapwing // San Francisco, CA</p>
-            <span>March 2025 - Present</span>
-          </div>
-          <ul>
-            <li>Improved AI dubbing quality, alignment, and reliability.</li>
-            <li>Built key parts of <a href="https://www.kapwing.com/kai">Kai</a>, Kapwing's multimodal creation agent.</li>
-            <li>Shipped fullstack features quickly in a startup environment.</li>
-          </ul>
-        </article>
+          <article class="job">
+            <p class="dates">Oct 2019 – Jun 2021</p>
+            <div class="details">
+              <h3>Juniper Networks</h3>
+              <p class="role">Software Engineer</p>
+              <p>
+                I helped design and launch a feature for Sky ATP, Juniper’s cloud security platform,
+                that <a href="https://networkingdocs.hpe.com/documentation/us/en/software/atp-cloud/atp-cloud-admin-guide/topics/concept/atp-cloud-encrypted-traffic-insights-overview.html" target="_blank" rel="noreferrer">detects threats in encrypted traffic</a>
+                without decrypting it. Juniper showcased the feature at RSA 2020.
+              </p>
+            </div>
+          </article>
 
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Senior Software Engineer</h3>
-            <p>Cradlepoint (part of Ericsson) // Los Gatos, CA and Remote, San Francisco, CA</p>
-            <span>June 2021 - November 2024</span>
-          </div>
-          <ul>
-            <li>Worked across both security and visibility/AI teams.</li>
-            <li>Built cloud services in Go and Python for secure networking products.</li>
-            <li>Designed APIs and data systems with Django, Redis, DynamoDB, and Kafka.</li>
-            <li>Helped launch the company's first AI-driven customer insights.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Software Engineer</h3>
-            <p>Juniper Networks // Sunnyvale, CA</p>
-            <span>October 2019 - June 2021</span>
-          </div>
-          <ul>
-            <li>Contributed to Sky ATP, a cloud-based Advanced Threat Protection platform.</li>
-            <li>Helped design and launch the Encrypted Traffic Analysis feature, showcased at RSA 2020.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Undergraduate Head Tutor</h3>
-            <p>UCSB Computer Science Department // Santa Barbara, CA</p>
-            <span>January 2018 - March 2019</span>
-          </div>
-          <ul>
-            <li>Paid head tutor, working with 60+ students each quarter across multiple CS classes.</li>
-            <li>Supported students in core programming coursework and helped create study resources.</li>
-          </ul>
-        </article>
-      </section>
-
-      <section id="projects" class="panel">
-        <h2><span class="section-icon" aria-hidden="true">✦</span> Selected Work</h2>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Kai</h3>
-            <p>Kapwing</p>
-          </div>
-          <p>Multimodal AI creation agent work spanning tooling, workflows, and reliability.</p>
-          <p class="link-row">
-            <a href="https://www.kapwing.com/kai" target="_blank" rel="noreferrer">View</a>
-          </p>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>AI Dubbing</h3>
-            <p>Kapwing</p>
-          </div>
-          <p>Speech quality and alignment improvements for multilingual video localization.</p>
-          <p class="link-row">
-            <a href="https://www.kapwing.com/ai/dubbing" target="_blank" rel="noreferrer">View</a>
-          </p>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Secure Connect</h3>
-            <p>Cradlepoint</p>
-          </div>
-          <p>Cloud backend work for secure networking products and supporting data systems.</p>
-          <p class="link-row">
-            <a href="https://cradlepoint.com/products/secure-connect/" target="_blank" rel="noreferrer">View</a>
-          </p>
-        </article>
-      </section>
-
-      <section id="education" class="panel">
-        <h2><span class="section-icon" aria-hidden="true">⊞</span> Education</h2>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>University of California, Santa Barbara</h3>
-            <p>Bachelor of Science in Computer Science</p>
-            <span>September 2015 - June 2019</span>
-          </div>
-          <p>Graduated with High Honors // GPA 3.9</p>
-          <p>Regents Scholar and member of the Engineering Honors Program.</p>
-        </article>
-      </section>
-
-      <section id="skills" class="panel">
-        <h2><span class="section-icon" aria-hidden="true">≈</span> Skills</h2>
-        <div class="skill-columns">
-          <div>
-            <h3>Focus Areas</h3>
-            <p>AI product engineering, LLM agents, multimodal systems, backend platforms, and end-to-end product delivery.</p>
-          </div>
-          <div>
-            <h3>Languages &amp; Frameworks</h3>
-            <p>Python, Golang, TypeScript, React, Django, REST APIs.</p>
-          </div>
-          <div>
-            <h3>Cloud &amp; Infrastructure</h3>
-            <ul>
-              <li>AWS: EC2, SQS, S3</li>
-              <li>Terraform</li>
-              <li>Kubernetes</li>
-              <li>Docker and Helm</li>
-              <li>Kafka</li>
-              <li>CI/CD</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Databases</h3>
-            <p>PostgreSQL, MongoDB, DynamoDB, Redis.</p>
-          </div>
-          <div>
-            <h3>Other</h3>
-            <p>Technical communication, Agile development, Git, JIRA/Confluence, Sentry, Amplitude.</p>
-          </div>
+          <article class="job">
+            <p class="dates">Jan 2018 – Mar 2019</p>
+            <div class="details">
+              <h3>UC Santa Barbara</h3>
+              <p class="role">Undergraduate Head Tutor, Computer Science</p>
+              <p>I tutored 60+ students each quarter and helped create study guides for programming courses.</p>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section id="milestones" class="panel">
-        <h2><span class="section-icon" aria-hidden="true">☄</span> Awards &amp; Milestones</h2>
-        <ul class="timeline">
-          <li>Senior Fullstack Software Engineer at Kapwing // March 2025 to Present</li>
-          <li>Senior Software Engineer at Cradlepoint, part of Ericsson // June 2021 to November 2024</li>
-          <li>Helped launch Encrypted Traffic Analysis at Juniper, showcased at RSA 2020</li>
-          <li>Regents Scholarship, UCSB</li>
-          <li>Graduated with High Honors, UCSB // 2019</li>
-          <li>Engineering Honors Program, UCSB</li>
-        </ul>
+      <section id="skills">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div>
+            <dt>AI agents</dt>
+            <dd>Agent orchestration, tool calling, multimodal systems, evaluations, prompt optimization, observability</dd>
+          </div>
+          <div>
+            <dt>Languages &amp; frameworks</dt>
+            <dd>Python, Go, TypeScript, JavaScript, React, Django, REST APIs</dd>
+          </div>
+          <div>
+            <dt>Cloud &amp; infrastructure</dt>
+            <dd>AWS (EC2, SQS, S3), GCP, Kubernetes, Docker, Helm, Terraform, CI/CD, Kafka</dd>
+          </div>
+          <div>
+            <dt>Databases</dt>
+            <dd>PostgreSQL, MongoDB, DynamoDB, Redis</dd>
+          </div>
+          <div>
+            <dt>Developer tools</dt>
+            <dd>Codex, Claude Code, Git, Sentry, Amplitude, Jira, Confluence</dd>
+          </div>
+        </dl>
       </section>
 
-      <section id="leadership" class="panel">
-        <h2><span class="section-icon" aria-hidden="true">♢</span> Leadership &amp; Community</h2>
+      <section id="projects">
+        <h2>Side projects</h2>
+        <div class="project-grid">
+          <article class="project">
+            <a class="project-link" href="https://lore.yossi.party/" target="_blank" rel="noreferrer">
+              <img class="preview" loading="lazy" src="./images/lore-steam.png" width="960" height="630" alt="" />
+              <h3>Lore<span class="arrow" aria-hidden="true"></span></h3>
+            </a>
+            <p>
+              Shareable reports on your Steam playtime and Todoist habits.
+            </p>
+            <a class="action" href="https://lore.yossi.party/steam/demo" target="_blank" rel="noreferrer">Try the Steam demo<span class="arrow" aria-hidden="true"></span></a>
+          </article>
 
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Board Member and Crew Captain</h3>
-            <p>Midnight Runners</p>
-            <span>June 2022 - Present</span>
+          <article class="project">
+            <a class="project-link" href="https://fucksalads.yossi.party/" target="_blank" rel="noreferrer">
+              <img class="preview" loading="lazy" src="./images/fucksalads-map.png" width="960" height="630" alt="" />
+              <h3>FuckSalads<span class="arrow" aria-hidden="true"></span></h3>
+            </a>
+            <p>
+              A guide to what’s worth ordering as a vegetarian in San Francisco.
+            </p>
+            <a class="action" href="https://fucksalads.yossi.party/map" target="_blank" rel="noreferrer">Explore the map<span class="arrow" aria-hidden="true"></span></a>
+          </article>
+        </div>
+      </section>
+
+      <section id="education">
+        <h2>Education &amp; honors</h2>
+        <article class="row">
+          <p class="dates">Sep 2015 – Jun 2019</p>
+          <div class="details">
+            <h3>University of California, Santa&nbsp;Barbara</h3>
+            <p class="role">B.S. in Computer Science</p>
+            <p>Graduated with High Honors (3.9 GPA). Regents Scholar and member of the Engineering Honors Program.</p>
           </div>
-          <p>
-            Help support a global running and fitness community through local leadership, event support, and community building.
-          </p>
         </article>
+      </section>
 
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Computer Science Tutor and Mentor</h3>
-            <p>UC Santa Barbara and AVID</p>
-          </div>
-          <p>
-            Mentored students in core computer science coursework and supported first-generation students academically through tutoring and study guidance.
-          </p>
+      <section id="leadership">
+        <h2>Community</h2>
+        <article class="row">
+          <h3>Midnight Runners</h3>
+          <p>I’m a board member and crew captain for this global nonprofit running club. I help organize local runs and events.</p>
+        </article>
+        <article class="row">
+          <h3>AVID</h3>
+          <p>I volunteered as a tutor for high school students preparing to be the first in their families to attend college.</p>
         </article>
       </section>
     </main>
-    <script src="./math-bg.js"></script>
+
+    <footer class="shell">
+      <span>Yossi Hertzberg</span>
+      <a href="#top">Back to top<span class="arrow" aria-hidden="true"></span></a>
+    </footer>
   </body>
 </html>
