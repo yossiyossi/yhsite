@@ -1,3 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 32" fill="none">
-  <path d="M2 3l9 14L22 3M11 17v12M24 3v26m16-26v26M24 16h16" stroke="#91d8b2" stroke-width="3.6" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 82" fill="#91d8b2" role="img" aria-label="YH wave">
+  <path d="M1 14Q16 14 23 31C35 11 48 2 62 2C77 2 84 13 78 25C75 14 67 11 57 15C34 24 35 62 1 63Q12 57 16 44Q12 27 1 14Z"/>
+  <path d="M25 62C44 49 41 19 65 21Q58 28 56 37Q66 34 76 39Q83 22 103 21Q88 33 86 51Q96 56 111 48Q95 66 71 59L73 50Q62 44 52 48Q42 62 25 62Z"/>
+  <path d="M6 78C38 74 46 50 64 59C81 68 92 71 109 58C84 93 68 66 47 73Q25 81 6 78Z"/>
 </svg>
